@@ -30,7 +30,7 @@
 - https://vials.sasupply.cn/insights/usp-660-381-iso-15378-vial-coa-dmf-dossier/
 - https://vials.sasupply.cn/insights/pharma-vial-stopper-cap-20gp-40hq-fcl-loading/
 
-## 4-Stage Quality Control Protocol
+## 3-Stage Quality Control Protocol
 - STAGE 01 · 100% Online CCD Camera & Hydrolytic QC: Optoelectronic inspection of crimp flange diameter (13mm Ø12.65±0.15mm; 20mm Ø20.0±0.20mm), bottom flatness, wall uniformity, and micro-cracks on every vial, plus batch English COA certifying USP <660> surface glass grains, arsenic/lead extractables, and polarimeter annealing residual stress ≤40 nm/mm.
 - STAGE 02 · Particulate-Free Cleanroom Inner Packing & RTU Depyrogenation: Bulk vials heat-shrunk under Class-100 laminar airflow inside virgin white PP honeycomb trays (zero paper-dust cardboard partitions), double-bagged in cleanroom PE liners inside 5-ply export cartons (<0.05% ocean transit breakage); RTU nested vials 0.22μm WFI ultrasonic washed, 350°C tunnel-depyrogenated (<0.25 EU/ml), and EO/Gamma sterilized (SAL 10⁻⁶).
 - STAGE 03 · FDA DMF Dossier, AQL 2.5 PSI & Qingdao JZ-13 Consolidation: Batch COA, FDA DMF Type III Letter of Authorization (LoA) & extractables summary, non-fumigation HDPE palletization (10 pallets/28.0 CBM in 20'GP; 22 pallets/66.0 CBM in 40'HQ), 30/40/30 milestone settlement (30% deposit / 40% AQL 2.5 PSI / 30% B/L & loading video), co-loaded via Qingdao Jiaozhou JZ-13 (1,600 m², 35 min to Qianwan Port CNTAO).
@@ -39,27 +39,27 @@
 - Parent Group: SASUPPLY Co., Ltd. | Qingdao Huicai Supply Co., Ltd. (https://www.sasupply.cn/)
 - Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
 - Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- VL-2R-CL: 2R (2ml) Clear 5.0 Borosilicate Tubular Vial (Ø16×35mm · 13mm Crimp) | 3,500 pcs/ctn · 0.038 CBM | 0.038 CBM | 13.5 kg
-- VL-2R-AM: 2R (2ml) Amber UV-Shield 5.0 Tubular Vial (Ø16×35mm · 13mm Crimp) | 3,500 pcs/ctn · 0.038 CBM | 0.038 CBM | 13.6 kg
-- VL-3M-CL: 3ml Peptide Lyophilization Clear 5.0 Vial (Ø16×38mm · 13mm Crimp) | 3,000 pcs/ctn · 0.038 CBM | 0.038 CBM | 13.2 kg
-- VL-6R-CL: 6R (5ml/6ml) Clear 5.0 Borosilicate Tubular Vial (Ø22×40mm · 20mm Crimp) | 2,000 pcs/ctn · 0.042 CBM | 0.042 CBM | 14.8 kg
-- VL-10R-CL: 10R (10ml) Clear 5.0 Borosilicate Tubular Vial (Ø24×45mm · 20mm Crimp) | 1,600 pcs/ctn · 0.044 CBM | 0.044 CBM | 15.2 kg
-- VL-10R-AM: 10R (10ml) Amber UV-Shield 5.0 Tubular Vial (Ø24×45mm · 20mm Crimp) | 1,600 pcs/ctn · 0.044 CBM | 0.044 CBM | 15.4 kg
-- VL-20R-CL: 20R (20ml) Clear 5.0 Borosilicate Tubular Vial (Ø30×55mm · 20mm Crimp) | 880 pcs/ctn · 0.046 CBM | 0.046 CBM | 14.8 kg
-- VL-30R-CL: 30R (30ml) Clear BAC Water & Multi-Dose 5.0 Vial (Ø30×75mm · 20mm Crimp) | 720 pcs/ctn · 0.048 CBM | 0.048 CBM | 15.6 kg
-- RTU-2R: 2R (2ml) RTU Sterile Depyrogenated Nested Vials (100 pcs/Tyvek Tub · 13mm) | 1,200 pcs (12 tubs)/ctn · 0.058 CBM | 0.058 CBM | 11.2 kg
-- RTU-6R: 6R (6ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm) | 576 pcs (12 tubs)/ctn · 0.062 CBM | 0.062 CBM | 10.8 kg
-- RTU-10R: 10R (10ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm) | 576 pcs (12 tubs)/ctn · 0.064 CBM | 0.064 CBM | 11.9 kg
-- MLD-30-AM: 30ml Heavy-Wall Molded Amber Type I Injection Bottle (20mm Crimp) | 600 pcs/ctn · 0.048 CBM | 0.048 CBM | 19.4 kg
-- MLD-50-CL: 50ml Heavy-Wall Molded Clear Borosilicate Infusion Vial (20mm Crimp) | 320 pcs/ctn · 0.050 CBM | 0.050 CBM | 18.6 kg
-- MLD-100-AM: 100ml Heavy-Wall Molded Clear / Amber Veterinary & IV Bottle (20mm Crimp) | 168 pcs/ctn · 0.052 CBM | 0.052 CBM | 17.8 kg
-- ST-13-LYO: 13mm Gray Bromobutyl 2-Leg Lyophilization Freeze-Dry Stopper (RTU Washed) | 10,000 pcs (5×2,000 bags)/ctn · 0.032 CBM | 0.032 CBM | 8.6 kg
-- ST-13-SRM: 13mm Gray Bromobutyl Flat Serum Injection Stopper (Low Fragmentation) | 10,000 pcs (5×2,000 bags)/ctn · 0.030 CBM | 0.030 CBM | 8.2 kg
-- ST-20-LYO: 20mm Gray Bromobutyl 2-Leg / 3-Leg Lyophilization Stopper (ISO 8362-5) | 5,000 pcs (5×1,000 bags)/ctn · 0.036 CBM | 0.036 CBM | 11.4 kg
-- ST-20-SRM: 20mm Gray Bromobutyl Multi-Puncture Serum & BAC Water Stopper | 5,000 pcs (5×1,000 bags)/ctn · 0.034 CBM | 0.034 CBM | 10.8 kg
-- ST-20-ETFE: 20mm ETFE / PTFE Fluoropolymer Film-Coated Biologics Lyo Stopper | 4,000 pcs (4×1,000 Tyvek bags)/ctn · 0.036 CBM | 0.036 CBM | 9.6 kg
-- CP-13-FO: 13mm Matte / Glossy Aluminum-Plastic Flip-Off Seal (Flush No-Text Top) | 10,000 pcs (5×2,000 PE bags)/ctn · 0.034 CBM | 0.034 CBM | 6.8 kg
-- CP-20-FO: 20mm Matte / Glossy Aluminum-Plastic Flip-Off Seal (Flush No-Text Top) | 5,000 pcs (5×1,000 PE bags)/ctn · 0.038 CBM | 0.038 CBM | 7.4 kg
-- CP-20-TO: 20mm Full Tear-Off & Center-Hole Anodized Aluminum Vial Seal | 6,000 pcs/ctn · 0.034 CBM | 0.034 CBM | 6.2 kg
-- KIT-3M-13: 3ml Peptide Complete 1:1:1 Kit (3ml 5.0 Vial + 13mm Lyo Stopper + 13mm Matte Cap) | 2,000 complete sets/ctn · 0.044 CBM | 0.044 CBM | 12.6 kg
-- KIT-30M-20: 30ml BAC Water Complete 1:1:1 Kit (30R 5.0 Vial + 20mm Serum Stopper + 20mm Cap) | 600 complete sets/ctn · 0.048 CBM | 0.048 CBM | 14.9 kg
+- VL-2R-CL: 2R (2ml) Clear 5.0 Borosilicate Tubular Vial (Ø16×35mm · 13mm Crimp) | 3,500 pcs/ctn | 0.038 CBM | 13.5 kg
+- VL-2R-AM: 2R (2ml) Amber UV-Shield 5.0 Tubular Vial (Ø16×35mm · 13mm Crimp) | 3,500 pcs/ctn | 0.038 CBM | 13.6 kg
+- VL-3M-CL: 3ml Peptide Lyophilization Clear 5.0 Vial (Ø16×38mm · 13mm Crimp) | 3,000 pcs/ctn | 0.038 CBM | 13.2 kg
+- VL-6R-CL: 6R (5ml/6ml) Clear 5.0 Borosilicate Tubular Vial (Ø22×40mm · 20mm Crimp) | 2,000 pcs/ctn | 0.042 CBM | 14.8 kg
+- VL-10R-CL: 10R (10ml) Clear 5.0 Borosilicate Tubular Vial (Ø24×45mm · 20mm Crimp) | 1,600 pcs/ctn | 0.044 CBM | 15.2 kg
+- VL-10R-AM: 10R (10ml) Amber UV-Shield 5.0 Tubular Vial (Ø24×45mm · 20mm Crimp) | 1,600 pcs/ctn | 0.044 CBM | 15.4 kg
+- VL-20R-CL: 20R (20ml) Clear 5.0 Borosilicate Tubular Vial (Ø30×55mm · 20mm Crimp) | 880 pcs/ctn | 0.046 CBM | 14.8 kg
+- VL-30R-CL: 30R (30ml) Clear BAC Water & Multi-Dose 5.0 Vial (Ø30×75mm · 20mm Crimp) | 720 pcs/ctn | 0.048 CBM | 15.6 kg
+- RTU-2R: 2R (2ml) RTU Sterile Depyrogenated Nested Vials (100 pcs/Tyvek Tub · 13mm) | 1,200 pcs (12 tubs)/ctn | 0.058 CBM | 11.2 kg
+- RTU-6R: 6R (6ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm) | 576 pcs (12 tubs)/ctn | 0.062 CBM | 10.8 kg
+- RTU-10R: 10R (10ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm) | 576 pcs (12 tubs)/ctn | 0.064 CBM | 11.9 kg
+- MLD-30-AM: 30ml Heavy-Wall Molded Amber Type I Injection Bottle (20mm Crimp) | 600 pcs/ctn | 0.048 CBM | 19.4 kg
+- MLD-50-CL: 50ml Heavy-Wall Molded Clear Borosilicate Infusion Vial (20mm Crimp) | 320 pcs/ctn | 0.050 CBM | 18.6 kg
+- MLD-100-AM: 100ml Heavy-Wall Molded Clear / Amber Veterinary & IV Bottle (20mm Crimp) | 168 pcs/ctn | 0.052 CBM | 17.8 kg
+- ST-13-LYO: 13mm Gray Bromobutyl 2-Leg Lyophilization Freeze-Dry Stopper (RTU Washed) | 10,000 pcs (5×2,000 bags)/ctn | 0.032 CBM | 8.6 kg
+- ST-13-SRM: 13mm Gray Bromobutyl Flat Serum Injection Stopper (Low Fragmentation) | 10,000 pcs (5×2,000 bags)/ctn | 0.030 CBM | 8.2 kg
+- ST-20-LYO: 20mm Gray Bromobutyl 2-Leg / 3-Leg Lyophilization Stopper (ISO 8362-5) | 5,000 pcs (5×1,000 bags)/ctn | 0.036 CBM | 11.4 kg
+- ST-20-SRM: 20mm Gray Bromobutyl Multi-Puncture Serum & BAC Water Stopper | 5,000 pcs (5×1,000 bags)/ctn | 0.034 CBM | 10.8 kg
+- ST-20-ETFE: 20mm ETFE / PTFE Fluoropolymer Film-Coated Biologics Lyo Stopper | 4,000 pcs (4×1,000 Tyvek bags)/ctn | 0.036 CBM | 9.6 kg
+- CP-13-FO: 13mm Matte / Glossy Aluminum-Plastic Flip-Off Seal (Flush No-Text Top) | 10,000 pcs (5×2,000 PE bags)/ctn | 0.034 CBM | 6.8 kg
+- CP-20-FO: 20mm Matte / Glossy Aluminum-Plastic Flip-Off Seal (Flush No-Text Top) | 5,000 pcs (5×1,000 PE bags)/ctn | 0.038 CBM | 7.4 kg
+- CP-20-TO: 20mm Full Tear-Off & Center-Hole Anodized Aluminum Vial Seal | 6,000 pcs/ctn | 0.034 CBM | 6.2 kg
+- KIT-3M-13: 3ml Peptide Complete 1:1:1 Kit (3ml 5.0 Vial + 13mm Lyo Stopper + 13mm Matte Cap) | 2,000 complete sets/ctn | 0.044 CBM | 12.6 kg
+- KIT-30M-20: 30ml BAC Water Complete 1:1:1 Kit (30R 5.0 Vial + 20mm Serum Stopper + 20mm Cap) | 600 complete sets/ctn | 0.048 CBM | 14.9 kg

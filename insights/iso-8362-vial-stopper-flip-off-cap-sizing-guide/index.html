@@ -139,9 +139,29 @@
     footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 12.5px; color: var(--muted); }
     .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    html { scroll-padding-top: 80px; }
+    body { font-size-adjust: from-font; }
+    h1, h2, h3, th { text-wrap: balance; }
+    p, li, dd { text-wrap: pretty; }
+    .skip-link { position: fixed; top: 12px; left: 12px; z-index: 100; padding: 8px 14px; border-radius: 6px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,0.22); }
+    .skip-link:not(:focus):not(:active) { clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; padding: 0; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    :where(a, button, summary, [tabindex="0"]):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+    .breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .nav-links a, .breadcrumb a, .footer-links a { min-height: 24px; min-width: 24px; display: inline-flex; align-items: center; }
+    tbody th[scope="row"] { background: transparent; color: var(--ink); font-weight: 650; font-size: 13px; white-space: nowrap; }
+    section[id], h2[id] { scroll-margin-top: 84px; }
+    @media (max-width: 780px) {
+      .nav-inner { height: auto; padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
+      .nav-links { width: 100%; overflow-x: auto; gap: 12px; padding-bottom: 2px; }
+      .nav-links .hide-sm { display: inline-flex; white-space: nowrap; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="nav-glass">
     <div class="container nav-inner">
       <a href="/" class="brand">SASUPPLY CZ-03 <span class="brand-pill">USP Type I Borosilicate Glass Vials</span></a>
@@ -153,44 +173,39 @@
       </nav>
     </div>
   </header>
-  <main class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="https://www.sasupply.cn/">SASUPPLY Group</a><span>/</span>
-      <a href="/">SASUPPLY CZ-03</a><span>/</span>
-      <a href="/insights/">Insights</a><span>/</span>
-      <span>ISO 8362 Vial, Stopper &amp; Flip-Off Sizing Guide</span>
-    </nav>
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="https://www.sasupply.cn/">SASUPPLY Group</a></li><li aria-hidden="true">/</li><li><a href="/">SASUPPLY CZ-03</a></li><li aria-hidden="true">/</li><li><a href="/insights/">Insights</a></li><li aria-hidden="true">/</li><li aria-current="page">ISO 8362 Vial, Stopper &amp; Flip-Off Sizing Guide</li></ol></nav>
     <article>
       <h1>ISO 8362 Vial, Stopper &amp; Flip-Off Sizing Guide</h1>
-      <p class="answer-lead">Direct engineering specification matrix for USP Type I Borosilicate Glass Vials (CZ-03): comparing all 4 flagship production lines and 12 primary export SKUs across material grades, dimensional tolerances, export carton dimensions, CBM, gross weight, and MOQ. Every technical specification below is locked 1:1 to our active Qingdao export catalog.</p>
+      <p class="answer-lead">Direct ISO 8362-1/2/3/4/5/6 dimensional specification matrix for SASUPPLY CZ-03 USP &lt;660&gt; Type I 5.0 neutral borosilicate glass vials (COE 4.9-5.1×10⁻⁶ K⁻¹, 2R-30R / 2ml-30ml), 13mm (Ø12.65±0.15mm flange) and 20mm (Ø20.0±0.20mm flange) crimp closures, RTU sterile nesting tubs (&lt;0.25 EU/ml), bromobutyl stoppers, and flush no-text flip-off caps locked 1:1 to our 24-SKU Qingdao export catalog.</p>
 
       <h2>Flagship Product Line Specification &amp; Engineering Matrix</h2>
       <p>Buyers specifying private-label or wholesale USP Type I Borosilicate Glass Vials should align material grade, testing standard, and primary pack geometry before requesting factory tooling or trial cartons:</p>
-      <div class="table-wrap"><table><thead><tr><th>Line</th><th>Engineering &amp; Material Scope</th><th>Verified Standards</th><th>Sample Carton Benchmark</th></tr></thead><tbody><tr><td>Line 01</td><td>01 · 5.0 Neutral Borosilicate Tubular Vials (Clear &amp; Amber, 2R-30R / 2ml-30ml, 13mm &amp; 20mm ISO 8362-1 Crimp, COE 4.9-5.1×10⁻⁶ K⁻¹, 8 SKUs: VL-2R-CL to VL-30R-CL)</td><td>ISO 15378 Primary Packaging Materials for Medicinal Products (Cleanroom GMP)</td><td>VL-3M-CL (Code 01-03): 3ml Peptide Lyophilization Clear 5.0 Borosilicate Tubular Vial, Ø16×38mm, 13mm crimp (flange Ø12.65±0.15mm) | 3,000 pcs/ctn (shrink PP trays + double PE) | 0.038 CBM/ctn | G.W. 13.2 kg/ctn | Verified order unit: min 1 ctn in BOM; 3-15 cleanroom boxes (0.60 CBM) Air Express Trial</td></tr><tr><td>Line 02</td><td>02 · RTU Sterile Depyrogenated Nested Vials (&lt;0.25 EU/ml, ISO 11040-7 Tyvek 1073B Tubs) &amp; Heavy-Wall Molded Borosilicate Injection Bottles (2R-100ml, 6 SKUs: RTU-2R to MLD-100-AM)</td><td>USP Containers-Glass (Type I 5.0 Neutral Borosilicate) &amp; EP 3.2.1</td><td>VL-10R-CL (Code 01-05): 10R (10ml) Clear 5.0 Borosilicate Tubular Vial, Ø24×45mm, 20mm ISO 8362-1 crimp (flange Ø20.0±0.20mm) | 1,600 pcs/ctn | 0.044 CBM/ctn | G.W. 15.2 kg/ctn | Verified order unit: min 1 ctn in BOM; ~620-740 ctns per 20'GP (28.0 CBM, 10 HDPE pallets)</td></tr><tr><td>Line 03</td><td>03 · 13mm &amp; 20mm Bromobutyl (BIIR) / Chlorobutyl (CIIR) &amp; ETFE Fluoropolymer Film-Coated Lyophilization &amp; Multi-Dose Serum Stoppers (Flat-Bagged RTU/RFS, 5 SKUs: ST-13-LYO to ST-20-ETFE)</td><td>USP Containers-Performance Testing (Amber UV-Shield Spectral Transmission on VL-2R-AM, VL-10R-AM, MLD-30-AM)</td><td>VL-30R-CL (Code 01-08): 30R (30ml) Clear BAC Water &amp; Multi-Dose 5.0 Borosilicate Vial, Ø30×75mm, 20mm crimp | 720 pcs/ctn | 0.048 CBM/ctn | G.W. 15.6 kg/ctn | Verified order unit: min 1 ctn in BOM; 14-20 days standard lead time (32,000,000 vials/month plant capacity)</td></tr><tr><td>Line 04</td><td>04 · 13mm &amp; 20mm Flush No-Text Matte/Glossy Aluminum-Plastic Flip-Off Seals (8011-H14), Anodized Tear-Off Seals &amp; 1:1:1 Pre-Matched Complete Kits (5 SKUs: CP-13-FO to KIT-30M-20)</td><td>USP Elastomeric Closures for Injections &amp; EP 3.2.9 (Multi-puncture coring &lt;2 fragments, dye reseal, zero 2-MBT, nitrosamine-free)</td><td>RTU-2R (Code 02-01): 2R (2ml) RTU Sterile Depyrogenated Nested Vials, 100 pcs/Tyvek 1073B tub (ISO 11040-7), 13mm crimp, &lt;0.25 EU/ml | 1,200 pcs (12 tubs)/ctn | 0.058 CBM/ctn | G.W. 11.2 kg/ctn | Verified order unit: min 1 ctn in BOM; SAL 10⁻⁶ direct aseptic isolator fill</td></tr></tbody></table></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="CZ-03 Flagship Product Line Specification and Engineering Matrix"><table><caption class="sr-only">CZ-03 Flagship Product Line Specification and Engineering Matrix</caption><thead><tr><th scope="col">Line</th><th scope="col">Engineering &amp; Material Scope</th><th scope="col">Verified Standards</th><th scope="col">Sample Carton Benchmark</th></tr></thead><tbody><tr><th scope="row">Line 01</th><td>01 · 5.0 Neutral Borosilicate Tubular Vials (Clear &amp; Amber, 2R-30R / 2ml-30ml, 13mm &amp; 20mm ISO 8362-1 Crimp, COE 4.9-5.1×10⁻⁶ K⁻¹, 8 SKUs: VL-2R-CL to VL-30R-CL)</td><td>ISO 15378 Cleanroom GMP · USP &lt;660&gt; Type I &amp; EP 3.2.1 · USP &lt;671&gt; Amber UV-Shield</td><td>VL-3M-CL (01-03): 3,000 pcs/ctn · 0.038 CBM · 13.2 kg GW | VL-10R-CL (01-05): 1,600 pcs/ctn · 0.044 CBM · 15.2 kg GW | 32M vials/mo capacity</td></tr><tr><th scope="row">Line 02</th><td>02 · RTU Sterile Depyrogenated Nested Vials (&lt;0.25 EU/ml, ISO 11040-7 Tyvek 1073B Tubs) &amp; 30ml-100ml Heavy-Wall Molded Borosilicate Bottles (6 SKUs: RTU-2R to MLD-100-AM)</td><td>ISO 11040-7 Tyvek 1073B · ISO 11135 EO / ISO 11137 Gamma SAL 10⁻⁶ · USP &lt;85&gt; (&lt;0.25 EU/ml) &amp; USP &lt;788&gt; · ISO 8362-4</td><td>RTU-2R (02-01): 1,200 pcs (12 tubs)/ctn · 0.058 CBM · 11.2 kg GW | MLD-30-AM (02-04): 600 pcs/ctn · 0.048 CBM · 19.4 kg GW</td></tr><tr><th scope="row">Line 03</th><td>03 · 13mm &amp; 20mm Bromobutyl (BIIR) / Chlorobutyl (CIIR) &amp; ETFE Fluoropolymer Film-Coated Lyophilization &amp; Multi-Dose Serum Stoppers (Flat-Bagged RTU/RFS, 5 SKUs: ST-13-LYO to ST-20-ETFE)</td><td>USP &lt;381&gt; Elastomeric Closures &amp; EP 3.2.9 · ISO 8362-2/5 (multi-puncture coring &lt;2 fragments, zero 2-MBT, nitrosamine-free)</td><td>ST-13-LYO (03-01): 10,000 pcs/ctn · 0.032 CBM · 8.6 kg GW | ST-20-SRM (03-04): 5,000 pcs/ctn · 0.034 CBM · 10.8 kg GW</td></tr><tr><th scope="row">Line 04</th><td>04 · 13mm &amp; 20mm Flush No-Text Matte/Glossy Aluminum-Plastic Flip-Off Seals (8011-H14), Anodized Tear-Off Seals &amp; 1:1:1 Pre-Matched Complete Kits (5 SKUs: CP-13-FO to KIT-30M-20)</td><td>ISO 8362-3/6 8011-H14 Aluminum Alloy Seals · Smooth Flush No-Emboss PP Buttons · Custom Pantone Color Matching</td><td>CP-20-FO (04-02): 5,000 pcs/ctn · 0.038 CBM · 7.4 kg GW | KIT-3M-13 (04-04): 2,000 matched 1:1:1 sets/ctn · 0.044 CBM · 12.6 kg GW</td></tr></tbody></table></div>
 
       <h2>First-Party SKU Export Specification Table (Core Selection)</h2>
       <p>The table below lists verified first-party SKU specifications extracted directly from the SASUPPLY CZ-03 master catalog for immediate procurement benchmarking:</p>
-      <div class="table-wrap"><table><thead><tr><th>SKU Code</th><th>Vial / Closure Specification</th><th>Standard</th><th>Export Pack</th><th>CBM / G.W.</th></tr></thead><tbody><tr><td>01-01</td><td>2R (2ml) Clear 5.0 Borosilicate Tubular Vial (Ø16×35mm · 13mm Crimp)</td><td>USP &lt;660&gt; Type I · 13mm</td><td>3,500 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.5 kg</td></tr><tr><td>01-02</td><td>2R (2ml) Amber UV-Shield 5.0 Tubular Vial (Ø16×35mm · 13mm Crimp)</td><td>USP &lt;660&gt; Type I · 13mm</td><td>3,500 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.6 kg</td></tr><tr><td>01-03</td><td>3ml Peptide Lyophilization Clear 5.0 Vial (Ø16×38mm · 13mm Crimp)</td><td>Peptide Standard · 13mm</td><td>3,000 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.2 kg</td></tr><tr><td>01-04</td><td>6R (5ml/6ml) Clear 5.0 Borosilicate Tubular Vial (Ø22×40mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>2,000 pcs/ctn · 0.042 CBM</td><td>0.042 CBM · 14.8 kg</td></tr><tr><td>01-05</td><td>10R (10ml) Clear 5.0 Borosilicate Tubular Vial (Ø24×45mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>1,600 pcs/ctn · 0.044 CBM</td><td>0.044 CBM · 15.2 kg</td></tr><tr><td>01-06</td><td>10R (10ml) Amber UV-Shield 5.0 Tubular Vial (Ø24×45mm · 20mm Crimp)</td><td>USP &lt;671&gt; UV · 20mm</td><td>1,600 pcs/ctn · 0.044 CBM</td><td>0.044 CBM · 15.4 kg</td></tr><tr><td>01-07</td><td>20R (20ml) Clear 5.0 Borosilicate Tubular Vial (Ø30×55mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>880 pcs/ctn · 0.046 CBM</td><td>0.046 CBM · 14.8 kg</td></tr><tr><td>01-08</td><td>30R (30ml) Clear BAC Water &amp; Multi-Dose 5.0 Vial (Ø30×75mm · 20mm Crimp)</td><td>BAC Water Spec · 20mm</td><td>720 pcs/ctn · 0.048 CBM</td><td>0.048 CBM · 15.6 kg</td></tr><tr><td>02-01</td><td>2R (2ml) RTU Sterile Depyrogenated Nested Vials (100 pcs/Tyvek Tub · 13mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>1,200 pcs (12 tubs)/ctn · 0.058 CBM</td><td>0.058 CBM · 11.2 kg</td></tr><tr><td>02-02</td><td>6R (6ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>576 pcs (12 tubs)/ctn · 0.062 CBM</td><td>0.062 CBM · 10.8 kg</td></tr><tr><td>02-03</td><td>10R (10ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>576 pcs (12 tubs)/ctn · 0.064 CBM</td><td>0.064 CBM · 11.9 kg</td></tr><tr><td>02-04</td><td>30ml Heavy-Wall Molded Amber Type I Injection Bottle (20mm Crimp)</td><td>ISO 8362-4 Molded · 20mm</td><td>600 pcs/ctn · 0.048 CBM</td><td>0.048 CBM · 19.4 kg</td></tr></tbody></table></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="CZ-03 Core Export SKU Dimensional and Carton Specification Table"><table><caption class="sr-only">CZ-03 Core Export SKU Dimensional and Carton Specification Table</caption><thead><tr><th scope="col">SKU Code</th><th scope="col">Vial / Closure Specification</th><th scope="col">Standard</th><th scope="col">Export Pack</th><th scope="col">CBM / G.W.</th></tr></thead><tbody><tr><th scope="row">01-01</th><td>2R (2ml) Clear 5.0 Borosilicate Tubular Vial (Ø16×35mm · 13mm Crimp)</td><td>USP &lt;660&gt; Type I · 13mm</td><td>3,500 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.5 kg</td></tr><tr><th scope="row">01-02</th><td>2R (2ml) Amber UV-Shield 5.0 Tubular Vial (Ø16×35mm · 13mm Crimp)</td><td>USP &lt;660&gt; Type I · 13mm</td><td>3,500 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.6 kg</td></tr><tr><th scope="row">01-03</th><td>3ml Peptide Lyophilization Clear 5.0 Vial (Ø16×38mm · 13mm Crimp)</td><td>Peptide Standard · 13mm</td><td>3,000 pcs/ctn · 0.038 CBM</td><td>0.038 CBM · 13.2 kg</td></tr><tr><th scope="row">01-04</th><td>6R (5ml/6ml) Clear 5.0 Borosilicate Tubular Vial (Ø22×40mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>2,000 pcs/ctn · 0.042 CBM</td><td>0.042 CBM · 14.8 kg</td></tr><tr><th scope="row">01-05</th><td>10R (10ml) Clear 5.0 Borosilicate Tubular Vial (Ø24×45mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>1,600 pcs/ctn · 0.044 CBM</td><td>0.044 CBM · 15.2 kg</td></tr><tr><th scope="row">01-06</th><td>10R (10ml) Amber UV-Shield 5.0 Tubular Vial (Ø24×45mm · 20mm Crimp)</td><td>USP &lt;671&gt; UV · 20mm</td><td>1,600 pcs/ctn · 0.044 CBM</td><td>0.044 CBM · 15.4 kg</td></tr><tr><th scope="row">01-07</th><td>20R (20ml) Clear 5.0 Borosilicate Tubular Vial (Ø30×55mm · 20mm Crimp)</td><td>ISO 8362-1 · 20mm</td><td>880 pcs/ctn · 0.046 CBM</td><td>0.046 CBM · 14.8 kg</td></tr><tr><th scope="row">01-08</th><td>30R (30ml) Clear BAC Water &amp; Multi-Dose 5.0 Vial (Ø30×75mm · 20mm Crimp)</td><td>BAC Water Spec · 20mm</td><td>720 pcs/ctn · 0.048 CBM</td><td>0.048 CBM · 15.6 kg</td></tr><tr><th scope="row">02-01</th><td>2R (2ml) RTU Sterile Depyrogenated Nested Vials (100 pcs/Tyvek Tub · 13mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>1,200 pcs (12 tubs)/ctn · 0.058 CBM</td><td>0.058 CBM · 11.2 kg</td></tr><tr><th scope="row">02-02</th><td>6R (6ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>576 pcs (12 tubs)/ctn · 0.062 CBM</td><td>0.062 CBM · 10.8 kg</td></tr><tr><th scope="row">02-03</th><td>10R (10ml) RTU Sterile Depyrogenated Nested Vials (48 pcs/Tyvek Tub · 20mm)</td><td>RTU Sterile · &lt;0.25 EU/ml</td><td>576 pcs (12 tubs)/ctn · 0.064 CBM</td><td>0.064 CBM · 11.9 kg</td></tr><tr><th scope="row">02-04</th><td>30ml Heavy-Wall Molded Amber Type I Injection Bottle (20mm Crimp)</td><td>ISO 8362-4 Molded · 20mm</td><td>600 pcs/ctn · 0.048 CBM</td><td>0.048 CBM · 19.4 kg</td></tr></tbody></table></div>
 
       <h2>Buyer Technical Selection Criteria</h2>
       <dl class="dl-grid">
         <div class="dl-card"><dt>Primary Material &amp; Grade Matching</dt><dd>01 · 5.0 Neutral Borosilicate Tubular Vials (Clear &amp; Amber, 2R-30R / 2ml-30ml, 13mm &amp; 20mm ISO 8362-1 Crimp, COE 4.9-5.1×10⁻⁶ K⁻¹, 8 SKUs: VL-2R-CL to VL-30R-CL)</dd></div>
         <div class="dl-card"><dt>Secondary &amp; High-Margin Line Pairing</dt><dd>02 · RTU Sterile Depyrogenated Nested Vials (&lt;0.25 EU/ml, ISO 11040-7 Tyvek 1073B Tubs) &amp; Heavy-Wall Molded Borosilicate Injection Bottles (2R-100ml, 6 SKUs: RTU-2R to MLD-100-AM)</dd></div>
-        <div class="dl-card"><dt>Regulatory &amp; Export Compliance Fit</dt><dd>ISO 15378 Primary Packaging Materials for Medicinal Products (Cleanroom GMP); USP Containers-Glass (Type I 5.0 Neutral Borosilicate) &amp; EP 3.2.1; USP Containers-Performance Testing (Amber UV-Shield Spectral Transmission on VL-2R-AM, VL-10R-AM, MLD-30-AM)</dd></div>
+        <div class="dl-card"><dt>Regulatory &amp; Export Compliance Fit</dt><dd>ISO 15378 Primary Packaging Materials for Medicinal Products (Cleanroom GMP); USP &lt;660&gt; Containers-Glass (Type I 5.0 Neutral Borosilicate) &amp; EP 3.2.1; USP &lt;671&gt; Containers-Performance Testing (Amber UV-Shield Spectral Transmission on VL-2R-AM, VL-10R-AM, MLD-30-AM)</dd></div>
         <div class="dl-card"><dt>Direct Golden Sample &amp; OEM Customization</dt><dd>Pre-production golden samples are sealed at our Qingdao headquarters (Building 179, Huanghe East Road, Huangdao District) before mass line scheduling.</dd></div>
       </dl>
 
       <h2>Frequently Asked Procurement Questions</h2>
       <div class="faq-list">
-        <details class="faq-item" open>
+        <details class="faq-item" name="cz03-faq" open>
           <summary>Can we mix multiple CZ-03 SKUs inside a single trial or 20GP/40HQ export order?</summary>
           <p>Yes. All 24 catalog SKUs support mixed-carton loading under a single Sasupply Co., Ltd. Master Proforma Invoice and Commercial Invoice. Use our live BOM calculator to simulate exact carton CBM and gross weight before quoting.</p>
         </details>
-        <details class="faq-item">
+        <details class="faq-item" name="cz03-faq">
           <summary>How are compliance dossiers and AQL inspection reports verified prior to payment?</summary>
           <p>Under our 30/40/30 milestone structure, the 40% pre-shipment payment is released only after your team reviews the resident engineer inspection report, golden-sample sign-off, and batch compliance documentation.</p>
         </details>
-        <details class="faq-item">
+        <details class="faq-item" name="cz03-faq">
           <summary>How fast does SASUPPLY return FOB Qingdao, CIF, or DDP costing sheets?</summary>
           <p>Export a plain-text BOM from our calculator or email your SKU list and destination port to wade@sasupply.cn (WhatsApp +86 15376737107) for a structured quotation within 4 business hours.</p>
         </details>
@@ -227,5 +242,9 @@
       </div>
     </div>
   </footer>
+
+<script type="speculationrules">
+{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/api/*"}},{"not":{"selector_matches":"[rel~=nofollow], .no-prerender, [download]"}}]},"eagerness":"moderate"}]}
+</script>
 </body>
 </html>
