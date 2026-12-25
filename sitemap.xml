@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vials.sasupply.cn/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vials.sasupply.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vials.sasupply.cn/"/>
+  </url>
+  <url>
+    <loc>https://vials.sasupply.cn/insights/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vials.sasupply.cn/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vials.sasupply.cn/insights/"/>
+  </url>
+  <url>
+    <loc>https://vials.sasupply.cn/insights/iso-8362-vial-stopper-flip-off-cap-sizing-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vials.sasupply.cn/insights/iso-8362-vial-stopper-flip-off-cap-sizing-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vials.sasupply.cn/insights/iso-8362-vial-stopper-flip-off-cap-sizing-guide/"/>
+  </url>
+  <url>
+    <loc>https://vials.sasupply.cn/insights/usp-660-381-iso-15378-vial-coa-dmf-dossier/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vials.sasupply.cn/insights/usp-660-381-iso-15378-vial-coa-dmf-dossier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vials.sasupply.cn/insights/usp-660-381-iso-15378-vial-coa-dmf-dossier/"/>
+  </url>
+  <url>
+    <loc>https://vials.sasupply.cn/insights/pharma-vial-stopper-cap-20gp-40hq-fcl-loading/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vials.sasupply.cn/insights/pharma-vial-stopper-cap-20gp-40hq-fcl-loading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vials.sasupply.cn/insights/pharma-vial-stopper-cap-20gp-40hq-fcl-loading/"/>
   </url>
 </urlset>

@@ -1,14 +1,31 @@
-# USP Type I Borosilicate Glass Vials | SASUPPLY CZ-03
-> USP Type I 5.0 neutral borosilicate tubular vials (clear & amber), RTU nested vials, bromobutyl stoppers & flip-off caps ex-Qingdao JZ-13.
+# SASUPPLY CZ-03 Pharmaceutical Glass Vials
+> ISO 15378 USP Type I 5.0 borosilicate glass vials (2R-30R, RTU sterile), bromobutyl lyo/serum stoppers & flush flip-off caps. FDA DMF LoA, FOB Qingdao.
 
-## Corporate Entity & Direct Export Desk
-- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
-- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
-- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://vials.sasupply.cn/
-- Full SKU Data: https://vials.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 24
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Consolidation & Settlement: 30/40/30 AQL 2.5 milestone settlement via Qingdao Jiaozhou JZ-13 (1,600 m2, ~35 min to Qingdao Qianwan Port)
+
+## 4 Flagship Product Lines
+- 01 · 5.0 Neutral Borosilicate Tubular Vials (Clear & Amber, 2R-30R / 2ml-30ml, 13mm & 20mm ISO 8362-1 Crimp, COE 4.9-5.1×10⁻⁶ K⁻¹, 8 SKUs: VL-2R-CL to VL-30R-CL)
+- 02 · RTU Sterile Depyrogenated Nested Vials (<0.25 EU/ml, ISO 11040-7 Tyvek 1073B Tubs) & Heavy-Wall Molded Borosilicate Injection Bottles (2R-100ml, 6 SKUs: RTU-2R to MLD-100-AM)
+- 03 · 13mm & 20mm Bromobutyl (BIIR) / Chlorobutyl (CIIR) & ETFE Fluoropolymer Film-Coated Lyophilization & Multi-Dose Serum Stoppers (Flat-Bagged RTU/RFS, 5 SKUs: ST-13-LYO to ST-20-ETFE)
+- 04 · 13mm & 20mm Flush No-Text Matte/Glossy Aluminum-Plastic Flip-Off Seals (8011-H14), Anodized Tear-Off Seals & 1:1:1 Pre-Matched Complete Kits (5 SKUs: CP-13-FO to KIT-30M-20)
+
+## Verified Standards & Quality Control
+- ISO 15378 Primary Packaging Materials for Medicinal Products (Cleanroom GMP)
+- USP <660> Containers-Glass (Type I 5.0 Neutral Borosilicate) & EP 3.2.1
+- USP <671> Containers-Performance Testing (Amber UV-Shield Spectral Transmission on VL-2R-AM, VL-10R-AM, MLD-30-AM)
+- USP <381> Elastomeric Closures for Injections & EP 3.2.9 (Multi-puncture coring <2 fragments, dye reseal, zero 2-MBT, nitrosamine-free)
+- ISO 8362-1 (Tubular Vials), ISO 8362-2/5 (Serum & Freeze-Dry Stoppers), ISO 8362-3/6 (Tear-Off & Flush Flip-Off Caps), ISO 8362-4 (Molded Bottles)
+- ISO 11040-7 RTU Nesting Tubs (Tyvek 1073B Lid) with Validated ISO 11135 (EO) or ISO 11137 (Gamma) Sterilization to SAL 10⁻⁶
+- USP <85> Bacterial Endotoxins (<0.25 EU/ml LAL Batch Report) & USP <788> Sub-Visible Particulate Matter Compliance
+- FDA DMF Type III Reference & Letter of Authorization (LoA) Support
+
+## Technical Procurement & FCL Insights
+- https://vials.sasupply.cn/insights/
+- https://vials.sasupply.cn/insights/iso-8362-vial-stopper-flip-off-cap-sizing-guide/
+- https://vials.sasupply.cn/insights/usp-660-381-iso-15378-vial-coa-dmf-dossier/
+- https://vials.sasupply.cn/insights/pharma-vial-stopper-cap-20gp-40hq-fcl-loading/
